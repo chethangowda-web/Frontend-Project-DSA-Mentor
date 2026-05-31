@@ -10,7 +10,7 @@
 // CONFIG
 // ═══════════════════════════════════════════════════
 const CONFIG = {
-  API_KEY: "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",
+  API_KEY: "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",
   API_URL: "https://api.groq.com/openai/v1/chat/completions",
   MODEL: "llama-3.3-70b-versatile",
   MAX_TOKENS: 3500,
